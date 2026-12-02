@@ -1,8 +1,8 @@
-# Prototypes — Christmas 2026
+# Prototypes — 1 January 2027
 
-Six research prototypes. Three have one-command entry points. One public taster is available.
+Eight frameworks, as listed on the public site. Two public tasters run today. The other works are private prototypes. The full source of the private frameworks comes under a commercial licence.
 
-## Public taster
+## Public tasters
 
 **Sovereign Compute taster**  
 https://github.com/JadeSileyWinditt/sovereign-compute-taster
@@ -15,48 +15,47 @@ bash setup_and_run.sh
 
 Shows k-of-n placement, kill/resume, and packet drops. Full source under license.
 
-## Usable now (private, one command)
-
-### 1. Sovereign Compute
-Delay-tolerant job placement and resume when links are intermittent.
+**Raptor residual taster**  
+https://github.com/JadeSileyWinditt/raptor-residual-taster
 
 ```bash
-git clone https://github.com/JadeSileyWinditt/Soverign-Compute.git
-cd Soverign-Compute
+git clone https://github.com/JadeSileyWinditt/raptor-residual-taster.git
+cd raptor-residual-taster
 bash setup_and_run.sh
 ```
 
-### 2. Ultra-low-power 6G Baseband
-Power-envelope check for a 2048-tile fabric under a 4 W limit.
+One-command residual decision layer for Raptor-style engines. Full source under license.
 
-```bash
-git clone https://github.com/JadeSileyWinditt/Ultra-low-power-6G-baseband-architecture.git
-cd Ultra-low-power-6G-baseband-architecture
-bash setup_and_run.sh
-```
+## Private frameworks
 
-### 3. Phx-passport
-Local track store that does not treat missing history as an error.
+The full source comes under a commercial licence. Temporary 7-day read-only collaborator access may be granted after verification. Public evaluation starts with the tasters above.
 
-```bash
-git clone https://github.com/JadeSileyWinditt/Phx-passport.git
-cd Phx-passport
-bash setup_and_run.sh
-```
+### Sovereign Compute
+Delay-tolerant job placement and resume when links are intermittent. Public taster: [sovereign-compute-taster](https://github.com/JadeSileyWinditt/sovereign-compute-taster).
 
-## Research prototypes
+### Raptor residual layer
+Residual confidence decision layer for Raptor-style engines. Public taster: [raptor-residual-taster](https://github.com/JadeSileyWinditt/raptor-residual-taster).
 
-### 4. Rubik Aero
+### Raptor modular verification
+Usable modular verification for Raptor engines, built from Phx-passport residual logic. Private prototype; no public taster.
+
+### Phx-passport
+A local track store that does not treat missing history as an error.
+
+### Ultra-low-power 6G Baseband
+Power-envelope check for a 2048-tile fabric under a 4 W limit. Co-simulation model, not silicon measurements.
+
+### Holographic Horizon Shield v2
+Boundary and horizon model (research).
+
+### Rubik Aero
 Structure-preserving discrete advection + near-wall model for Cd / Cl / L/D.
 NACA 0012 benchmark included.
 
-### 5. Residue Theorem 2D Particle Simulator
+### Residue Theorem 2D Particle Simulator
 Complex-analysis residue theorem mapped to an interactive physics engine.
-
-### 6. Holographic Horizon Shield v2
-Boundary and horizon model (research).
 
 ---
 
-Evaluation and commercial contact: [EVALUATION.md](EVALUATION.md)  
+Evaluation and commercial contact: [EVALUATION.md](EVALUATION.md) and [COMMERCIAL.md](COMMERCIAL.md).  
 Authorship only on public repositories. Source license by request.

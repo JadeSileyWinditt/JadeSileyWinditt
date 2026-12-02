@@ -6,7 +6,7 @@ Temporary evaluation access to the private repositories may be granted for a fix
 
 Commercial use, modification for production systems, or redistribution requires a separate written license.
 
-Evaluation requests: jadesileywinditt@gmail.com  
+Evaluation requests: jadeavsileywinditt@gmail.com  
 Subject line: Evaluation – [organisation] – [intended use]
 
 Access is not automatic.  
@@ -21,7 +21,7 @@ A paid source license grants the licensee the right to use, modify, and deploy t
 The license does not include the right to redistribute the source, publish derivative works, or sublicense.
 
 Terms, scope, and fee are set by written agreement only.  
-Contact: jadesileywinditt@gmail.com
+Contact: jadeavsileywinditt@gmail.com
 
 ## Public repositories
 

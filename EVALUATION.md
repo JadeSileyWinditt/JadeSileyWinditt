@@ -1,34 +1,29 @@
 # Evaluation Guide
 
-Three prototypes have a single setup-and-run script.
+Two public tasters have a single setup-and-run script. The full source of the private frameworks comes under a commercial licence. Temporary 7-day read-only collaborator access may be granted after verification. Public evaluation starts with the tasters below.
 
-## Sovereign Compute
+## Sovereign Compute taster
 Delay-tolerant placement and resume.
 
 ```bash
-git clone https://github.com/JadeSileyWinditt/Soverign-Compute.git
-cd Soverign-Compute
+git clone https://github.com/JadeSileyWinditt/sovereign-compute-taster.git
+cd sovereign-compute-taster
 bash setup_and_run.sh
 ```
 
-## Ultra-low-power 6G baseband
-Power-envelope check (internal co-sim model).
+https://github.com/JadeSileyWinditt/sovereign-compute-taster
+
+## Raptor residual taster
+One-command residual decision layer for Raptor-style engines.
 
 ```bash
-git clone https://github.com/JadeSileyWinditt/Ultra-low-power-6G-baseband-architecture.git
-cd Ultra-low-power-6G-baseband-architecture
+git clone https://github.com/JadeSileyWinditt/raptor-residual-taster.git
+cd raptor-residual-taster
 bash setup_and_run.sh
 ```
 
-## Phx-passport
-Local track store that does not error on missing history.
+https://github.com/JadeSileyWinditt/raptor-residual-taster
 
-```bash
-git clone https://github.com/JadeSileyWinditt/Phx-passport.git
-cd Phx-passport
-bash setup_and_run.sh
-```
+Each public taster script runs the main demo. The Sovereign Compute taster also runs its chaos suite. The tasters are provided for evaluation only.
 
-Each script installs what is needed, runs the main demo, then runs the chaos suite.
-
-Commercial evaluation or source license: jadesileywinditt@gmail.com
+Commercial evaluation or source license: jadeavsileywinditt@gmail.com
