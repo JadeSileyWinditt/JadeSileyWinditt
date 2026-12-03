@@ -25,5 +25,6 @@ Contact: jadeavsileywinditt@gmail.com
 
 ## Public repositories
 
-Remain under the existing research-and-educational license.  
-Commercial use is not granted by the public LICENSE file.
+The public taster repositories are all rights reserved and proprietary. Each LICENSE file permits you to view and run the one-command taster for personal evaluation only.  
+Without prior written permission, the public tasters may not be used for any commercial purpose, copied, modified, made into derivative works, distributed as full source, or incorporated into any product or service.  
+Commercial licenses are available. Contact: jadeavsileywinditt@gmail.com
