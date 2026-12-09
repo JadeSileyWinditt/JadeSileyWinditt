@@ -13,7 +13,7 @@ cd sovereign-compute-taster
 bash setup_and_run.sh
 ```
 
-Shows k-of-n placement, kill/resume, and packet drops. Full source under license.
+Shows k-of-n placement, a node kill with resume on the surviving nodes, and simulated packet drops. Full source under license.
 
 **Raptor residual taster**  
 https://github.com/JadeSileyWinditt/raptor-residual-taster
