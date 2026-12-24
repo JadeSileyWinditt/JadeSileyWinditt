@@ -31,5 +31,3 @@ Request by email only. Access is not automatic.
 - Fault-tolerant distributed systems  
 - Compute for constrained and orbital environments  
 - Private frameworks under the Sovereign Compute name  
-
-No open issues. No pull requests on private repositories.
